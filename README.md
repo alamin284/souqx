@@ -22,7 +22,7 @@ A fast, responsive e-commerce web application built with Next.js, TypeScript, an
 ## Quick Start
 
 1. **Clone the repository:**
-   ```bash
+```bash
    git clone [https://github.com/code-islah/souqx.git](https://github.com/code-islah/souqx.git)
    cd souqx
 
@@ -30,23 +30,21 @@ A fast, responsive e-commerce web application built with Next.js, TypeScript, an
 
 2. **Install dependencies:**
 ```bash
-npm install
+  npm install
 
 ```
 
 
 3. **Run the development server:**
 ```bash
-npm run dev
+  npm run dev
 
 ```
 
 
 4. **Open the app:**
-Navigate to [http://localhost:3000](http://localhost:3000) in your browser.
+Navigate to http://localhost:3000 in your browser.
 
 ## License
 
-[MIT](https://www.google.com/search?q=LICENSE)
-
-```
+This project is licensed under the MIT License.
