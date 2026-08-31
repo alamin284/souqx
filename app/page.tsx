@@ -9,6 +9,7 @@ import MobileNav from "@/components/MobileNav";
 import ProductCard from "@/components/ProductCard";
 import TestimonialCard from "@/components/TestimonialCard";
 import Marquee from "@/components/Marquee";
+import AIChat from "@/components/AIChat";
 
 const products = [
   {
@@ -69,10 +70,7 @@ export default function Home() {
     <main className="mx-auto bg-white shadow-2xl">
       <header className="hero-bg flex min-h-[90vh] flex-col justify-between overflow-hidden bg-cover bg-center p-6 text-white md:p-12">
         <nav className="flex items-center justify-between text-xs font-medium uppercase tracking-wider">
-          <Link
-            href="/"
-            className="text-2xl font-bold tracking-tight"
-          >
+          <Link href="/" className="text-2xl font-bold tracking-tight">
             <span className="normal-case">SouqX</span>
           </Link>
 
@@ -149,6 +147,8 @@ export default function Home() {
                   ›
                 </span>
               </a>
+
+              <AIChat />
             </div>
           </div>
 
